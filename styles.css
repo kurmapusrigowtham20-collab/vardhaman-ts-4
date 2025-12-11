@@ -1,0 +1,402 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    background-color: rgb(18, 3, 57);
+    display: flex;
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.top {
+    display: flex;
+}
+
+.logo {
+    padding-left: 490px;
+    gap: 15px;
+    text-decoration: none;
+    display: flex;
+    cursor: pointer;
+    padding-top: 15px;
+
+}
+
+.logo a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.row2 {
+    display: flex;
+    /* flex-wrap: wrap; */
+    height: 100px;
+    padding: 2px;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    align-items: center;
+    /* object-fit: cover; */
+    /* z-index: -1; */
+}
+
+.firstdiv img {
+    height: 80px;
+    width: 90px;
+    margin-left: 20px;
+    padding-left: 110%;
+}
+
+.headtitle h4 {
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 6px;
+
+}
+
+.headtitle p {
+    font-size: 17px;
+    font-weight: bolder;
+    padding-bottom: 15px;
+}
+
+.headtitle {
+    padding-left: 10%;
+    color: rgb(16, 16, 50);
+}
+
+.secdiv {
+    padding-top: 10px;
+    color: rgb(16, 16, 50);
+    font-size: 11px;
+    flex-grow: 1;
+    text-align: right;
+    padding-right: 40px;
+    font-weight: bold;
+    padding-bottom: 30px;
+
+}
+
+nav {
+    background-color: rgb(18, 3, 57);
+    padding: 5px 12px;
+    color: aliceblue;
+    position: fixed;
+
+}
+
+/* 1. Fix header */
+.header {
+    background-color: rgb(18, 3, 57);
+    display: flex;
+    width: 100%;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 55px;
+    /* <= give header a fixed height */
+}
+
+/* 2. Fix nav directly below header */
+nav {
+    background-color: rgb(18, 3, 57);
+    padding: 5px 12px;
+    color: aliceblue;
+    position: fixed;
+    top: 55px;
+    /* <= nav appears below header */
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+/* 1. Fix header */
+.header {
+    background-color: rgb(18, 3, 57);
+    display: flex;
+    width: 100%;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 55px;
+    /* <= give header a fixed height */
+}
+
+/* 2. Fix nav directly below header */
+nav {
+    background-color: rgb(18, 3, 57);
+    padding: 5px 12px;
+    color: aliceblue;
+    position: fixed;
+    top: 55px;
+    /* <= nav appears below header */
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+.header {
+    height: 55px;
+}
+
+/* ROW2 - logo section */
+.row2 {
+    position: fixed;
+    top: 55px;
+    width: 100%;
+    height: 110px;
+    z-index: 998;
+    background: white;
+    transition: top 0.3s ease, opacity 0.3s ease;
+}
+
+/* NAV */
+nav {
+    position: fixed;
+    top: 165px;
+    /* 55px header + 110px row2 */
+    height: 50px;
+    width: 100%;
+    z-index: 997;
+    background: rgb(18, 3, 57);
+    transition: top 0.3s ease;
+}
+
+/* BODY */
+body {
+    margin-top: 215px;
+    /* 55 + 110 + 50 */
+}
+
+
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: center;
+    gap: 69px;
+}
+
+nav ul li {
+    color: white;
+    position: relative;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-size: 12px;
+
+}
+
+nav ul li:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+nav ul li ul {
+    display: none;
+    position: absolute;
+    background: rgb(16, 16, 50);
+    top: 45px;
+    left: 0;
+    min-width: 150px;
+    border-radius: 5px;
+    padding: 10px 0;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav ul li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 8px;
+    height: 18px;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+
+nav ul li ul li:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.vertical-line {
+    width: 1px;
+    height: 20px;
+}
+
+.content {
+
+    width: 97%;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: justify;
+
+
+}
+
+.content h2 {
+    padding-left: 15%;
+}
+
+.scrollsection h4 {
+    display: flex;
+}
+
+.scrollsection {
+    z-index: 5;
+}
+
+.img1 {
+    display: flex;
+}
+
+.sub {
+    display: flex;
+    gap: 20px;
+    background-color: whitesmoke;
+}
+
+.whyhead h2 {
+    padding-left: 40%;
+    padding: 50px;
+    text-align: center;
+}
+
+.symbol img {
+    height: 40px;
+    width: 40px;
+}
+
+.why {
+    display: flex;
+    padding: 20px 40px;
+}
+
+.symbol {
+    display: flex;
+    gap: 50px;
+}
+
+.rank {
+    text-align: center;
+    padding: 30px 70px;
+    background-color: whitesmoke;
+
+}
+
+.sym img {
+    padding: 10px 50px;
+}
+
+.para h2 {
+    text-align: center;
+}
+
+.para p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.video {
+    display: flex;
+}
+
+.para a {
+    color: orange;
+}
+.imgs1 h3{
+    padding-left: 80px;
+}
+.imgs1 button {
+    background-color: orange;
+    color: white;
+    border: none;
+    
+}
+
+.imgs2 img{
+height: 72%;
+width: 410px;
+}
+.imgs2 button{
+    background-color: orange;
+    color: white;
+    border: none;
+   
+}
+.bottom{
+    display: flex;
+}
+.imgs2 h3{
+    padding-left: 90px;
+}
+.bottom1 img{
+    width:200px;
+    height: 30;
+    gap: 20px;
+
+}
+.bottom1{
+    display: flex;
+    gap: 20px;
+}
+.footer{
+    padding-left: 10%;
+    padding-top: 20px;
+    display: flex;
+    gap: 150px;
+    background-color:rgb(20, 12, 41) ;
+color: white;
+}
+.f1 h3{
+    color: orange;
+}
+.f1 a{
+    color: orange;
+}
+.f1 i{
+padding-left: 30px;
+font-size: xx-large;
+}
+.footer p:hover{
+    color: orange;
+
+}
+.f1 i:hover{
+    color:orange;
+}
+.last{
+text-align: center;
+height: 40px;
+padding-top: 20px;
+}
